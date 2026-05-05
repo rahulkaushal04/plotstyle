@@ -134,18 +134,15 @@ All available palettes:
 
 | Name | Colors |
 |------|---------|
+| `conservative-colorblind` | 7 |
 | `okabe-ito` | 8 |
-| `tol-bright` | 7 |
-| `tol-muted` | 10 |
-| `tol-vibrant` | 7 |
-| `tol-light` | 9 |
-| `tol-high-contrast` | 3 |
-| `tol-rainbow-4` | 4 |
-| `tol-rainbow-6` | 6 |
-| `tol-rainbow-8` | 8 |
-| `tol-rainbow-10` | 10 |
-| `tol-rainbow-12` | 12 |
 | `safe-grayscale` | 6 |
+| `tol-bright` | 7 |
+| `tol-high-contrast` | 3 |
+| `tol-light` | 9 |
+| `tol-muted` | 10 |
+| `tol-rainbow-1` through `tol-rainbow-23` | 1-23 |
+| `tol-vibrant` | 7 |
 
 To list all palettes programmatically:
 

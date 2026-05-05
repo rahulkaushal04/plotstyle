@@ -46,7 +46,7 @@ Nature → IEEE Transactions
 ──────────────────────────────────────────────────
 Column Width (single):  89.0mm → 88.9mm
 Column Width (double):  183.0mm → 182.0mm
-Max Height:             247.0mm → 216.0mm
+Max Height:             170.0mm → 216.0mm
 Font Family:            Helvetica, Arial → Times New Roman, Helvetica, Arial
 Min Font Size:          5.0pt → 9.0pt
 Max Font Size:          7.0pt → 10.0pt
