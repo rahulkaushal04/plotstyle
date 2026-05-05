@@ -38,7 +38,7 @@ Example output:
 │      PlotStyle Validation Report: Nature             │
 ├──────────┬───────────────────────────────────────────┤
 │ ✓ PASS   │ Figure width: 89.0mm (single column)      │
-│ ✓ PASS   │ Height within max allowed (247.0mm)        │
+│ ✓ PASS   │ Height within max allowed (170.0mm)        │
 │ ✗ FAIL   │ Font size 4pt below minimum 5pt            │
 │ ✓ PASS   │ Line weights OK                            │
 └──────────┴───────────────────────────────────────────┘

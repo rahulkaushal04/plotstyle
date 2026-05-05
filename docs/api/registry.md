@@ -16,13 +16,6 @@ Lazy-loading journal specification registry.
    :members:
 ```
 
-## `SpecAssumptionWarning`
-
-```{eval-rst}
-.. autoclass:: plotstyle.specs.SpecAssumptionWarning
-   :members:
-```
-
 ## `registry`
 
 ```{eval-rst}
@@ -78,7 +71,7 @@ Lazy-loading journal specification registry.
 from plotstyle.specs import registry
 
 registry.list_available()
-# ['acs', 'cell', 'elsevier', 'ieee', 'nature', 'plos', 'prl', 'science', 'springer', 'wiley']
+# ['acm', 'acs', 'cell', 'elsevier', 'ieee', 'nature', 'plos', 'prl', 'science', 'springer', 'usenix', 'wiley']
 ```
 
 ### Get a spec

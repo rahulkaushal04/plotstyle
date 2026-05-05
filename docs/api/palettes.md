@@ -36,18 +36,15 @@ Journal-aware color palettes with colorblind-safe defaults.
 
 | Palette name | Colors | Description |
 |-------------|---------|-------------|
+| `conservative-colorblind` | 7 | Safe under all major CVDs including tritanopia; Paul Tol Vibrant subset |
 | `okabe-ito` | 8 | Okabe & Ito (2008), designed for color vision deficiencies |
-| `tol-bright` | 7 | Paul Tol's bright qualitative scheme |
-| `tol-muted` | 10 | Paul Tol's muted qualitative scheme |
-| `tol-vibrant` | 7 | Paul Tol's vibrant qualitative scheme |
-| `tol-light` | 9 | Paul Tol's light qualitative scheme |
-| `tol-high-contrast` | 3 | Paul Tol's high-contrast scheme, optimised for print |
-| `tol-rainbow-4` | 4 | Paul Tol's discrete rainbow (4 steps) |
-| `tol-rainbow-6` | 6 | Paul Tol's discrete rainbow (6 steps) |
-| `tol-rainbow-8` | 8 | Paul Tol's discrete rainbow (8 steps) |
-| `tol-rainbow-10` | 10 | Paul Tol's discrete rainbow (10 steps) |
-| `tol-rainbow-12` | 12 | Paul Tol's discrete rainbow (12 steps) |
 | `safe-grayscale` | 6 | Luminance-separated for black-and-white print |
+| `tol-bright` | 7 | Paul Tol's bright qualitative scheme |
+| `tol-high-contrast` | 3 | Paul Tol's high-contrast scheme, optimised for print |
+| `tol-light` | 9 | Paul Tol's light qualitative scheme |
+| `tol-muted` | 10 | Paul Tol's muted qualitative scheme |
+| `tol-rainbow-1` through `tol-rainbow-23` | 1-23 | Paul Tol's discrete rainbow at every size from 1 to 23. Use the key matching your series count (e.g. `tol-rainbow-5` for 5 series). |
+| `tol-vibrant` | 7 | Paul Tol's vibrant qualitative scheme |
 
 Names accept either hyphens (`tol-bright`) or underscores (`tol_bright`).
 
@@ -60,7 +57,7 @@ overlay applied in the same `use()` call overrides this default.
 | Journal | Default palette |
 |---------|----------------|
 | `nature`, `plos`, `cell` | `okabe-ito` |
-| `acs`, `elsevier`, `springer` | `tol-bright` |
+| `acm`, `acs`, `elsevier`, `springer`, `usenix` | `tol-bright` |
 | `prl`, `wiley` | `tol-muted` |
 | `science` | `tol-vibrant` |
 | `ieee` | `safe-grayscale` |

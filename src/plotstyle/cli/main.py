@@ -138,11 +138,17 @@ def _cmd_fonts_journal(journal: str) -> int:
 
 def _cmd_fonts_overlay(overlay_key: str) -> int:
     """Check which fonts required by *overlay_key* are installed on this system."""
+    import warnings
+
+    from plotstyle._utils.warnings import FontFallbackWarning
     from plotstyle.engine.fonts import check_overlay_fonts
     from plotstyle.overlays import overlay_registry
 
     overlay = overlay_registry.get(overlay_key)
-    status = check_overlay_fonts(overlay)
+
+    with warnings.catch_warnings():
+        warnings.simplefilter("ignore", FontFallbackWarning)
+        status = check_overlay_fonts(overlay)
 
     print(f"Font check for overlay: {overlay.name}")
     print(_INFO_SEPARATOR)
@@ -165,6 +171,13 @@ def _cmd_fonts_overlay(overlay_key: str) -> int:
     else:
         print("Warning: none of the required fonts are installed.")
         print("Non-Latin characters may not render correctly.")
+        print()
+        print(
+            "Next steps: install the fonts at the OS level, then rebuild Matplotlib's font cache:"
+        )
+        print(
+            '  python -c "from matplotlib.font_manager import _load_fontmanager; _load_fontmanager(try_read_cache=False)"'
+        )
 
     return 0
 
