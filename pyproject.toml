@@ -96,7 +96,7 @@ dev = [
     "pytest-cov>=6.0,<8",
     "pytest-mpl>=0.18,<1",
     "ruff>=0.15,<1",
-    "mypy>=1.15,<2",
+    "mypy>=1.15,<3",
     "pre-commit>=4.0,<5",
 ]
 
